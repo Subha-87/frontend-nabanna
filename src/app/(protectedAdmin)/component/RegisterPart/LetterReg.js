@@ -55,7 +55,7 @@ const LetterReg = ({setData}) => {
           <Label className="mr-2 font-bold text-2xl">Search Letter :</Label>
           <input
             type="text"
-            placeholder="User/Rank/Dept/Room/Status"
+            placeholder="User/Rank/Dept/Room/Type"
             value={searchLetter}
             className="searchInput"
             onChange={(e) => setSearchLetter(e.target.value)}

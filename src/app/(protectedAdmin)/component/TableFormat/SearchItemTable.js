@@ -1,9 +1,11 @@
 import { Table } from "react-bootstrap";
+
+
 import { useState, useEffect } from "react";
 import { Button } from "@mui/material";
 import ItemEditBtn from "../ActionButton/ItemEditBtn";
 
-import "./TableStyle.css"
+import "./TableStyle.css";
 
 const SearchItemTable = ({ data, modalOff }) => {
   const [itItemData, setItItemData] = useState(data);
@@ -13,7 +15,7 @@ const SearchItemTable = ({ data, modalOff }) => {
   };
   return (
     <>
-      <Table striped bordered hover className="custom-table">
+      <Table striped bordered hover sx={inventoryTableStyle}>
         <thead>
           <tr>
             <th>Serial</th>
@@ -94,3 +96,28 @@ const SearchItemTable = ({ data, modalOff }) => {
 };
 
 export default SearchItemTable;
+
+const inventoryTableStyle = {
+  minWidth: "1100px",
+
+  "& .MuiTableHead-root .MuiTableCell-root": {
+    background: "#eaf2fb",
+    color: "#164e87",
+    fontWeight: 700,
+    fontSize: "13px",
+    whiteSpace: "nowrap",
+    borderBottom: "2px solid #cbdcf0",
+    padding: "13px 15px",
+  },
+
+  "& .MuiTableBody-root .MuiTableCell-root": {
+    fontSize: "13px",
+    color: "#334155",
+    padding: "12px 15px",
+    borderBottom: "1px solid #e8edf3",
+  },
+
+  "& .MuiTableBody-root .MuiTableRow-root:hover": {
+    backgroundColor: "#f1f7ff",
+  },
+};
