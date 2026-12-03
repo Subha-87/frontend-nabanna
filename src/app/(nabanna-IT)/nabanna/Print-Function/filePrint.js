@@ -144,11 +144,7 @@ export const pdfPrint = (fetchData) => {
       // Signature labels
       taskPdf.setFontSize(10);
 
-      taskPdf.text(
-        "Service Engineer Signature",
-        margin,
-        footerY - 10
-      );
+      
 
       taskPdf.text(
         "PWD Signature",
@@ -170,11 +166,7 @@ export const pdfPrint = (fetchData) => {
       // Footer texts
       taskPdf.setFontSize(9);
 
-      taskPdf.text(
-        `Generated: ${new Date().toLocaleDateString()}`,
-        margin,
-        footerY
-      );
+      
 
       taskPdf.text(
         `Page ${pageNumber} of ${totalPages}`,

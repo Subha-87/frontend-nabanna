@@ -27,7 +27,7 @@ const NetWorkTab = () => {
     return pendingData.length;
   };
   return (
-    <Tabs defaultActiveKey="Network Complain" className="custom-tabs" fill>
+    <Tabs defaultActiveKey="Incoming-Requisition" className="custom-tabs" fill>
       {dashboard.map((page, i) => (
         <Tab
           eventKey={page}

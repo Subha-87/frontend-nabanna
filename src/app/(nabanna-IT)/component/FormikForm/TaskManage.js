@@ -106,6 +106,7 @@ const StyledButton = styled(Button)(({ theme }) => ({
 }));
 
 const TaskManage = ({ editableInfo, modalStat, onRefresh }) => {
+  //console.log(editableInfo)
   const { authName } = useAuth();
   const axios = useAxios();
 
@@ -115,12 +116,12 @@ const TaskManage = ({ editableInfo, modalStat, onRefresh }) => {
     "Swagatam Dutta",
     "Shirshendu Mukherjee",
     "Partha Nag Choudhury",
-    "Rittick Kumar Dey",
     "Debashis Halder",
     "Rajdeep Saha",
-    "Baladeb Mukherjee",
     "JE_IT_Nabanna",
   ];
+
+
 
   const addedFieldValue = {
     it_personnel: "",
@@ -185,7 +186,9 @@ const TaskManage = ({ editableInfo, modalStat, onRefresh }) => {
           })
         : null;
 
-      const promises = isVoice ? [netApi, voiceApi, adminApi] : [netApi, adminApi];
+      const promises = isVoice
+        ? [netApi, voiceApi, adminApi]
+        : [netApi, adminApi];
 
       const results = await Promise.allSettled(promises);
 
@@ -324,7 +327,9 @@ const TaskManage = ({ editableInfo, modalStat, onRefresh }) => {
                       // Style the text label inside the FormControlLabel
                       "& .MuiTypography-root": {
                         fontSize: "0.85rem !important",
-                        fontWeight: isSelected ? "600 !important" : "500 !important",
+                        fontWeight: isSelected
+                          ? "600 !important"
+                          : "500 !important",
                         color: isSelected ? style.activeBorder : "#6b7280",
                       },
                     }}

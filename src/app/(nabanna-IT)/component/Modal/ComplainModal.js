@@ -657,7 +657,7 @@ export const AddComplainModal = ({ isOpen, isClose, onPostSuccess }) => {
     designation: Yup.string().required("Rank is required!"),
     department: Yup.string().required("Select Any Department!"),
     //room: Yup.string().required("Room No is required!"),
-    contact: Yup.string().required("Contact is required!"),
+    //contact: Yup.string().required("Contact is required!"),
   });
 
   const handleComplain = async (values, { resetForm, setSubmitting }) => {
@@ -1078,10 +1078,10 @@ export const AddComplainModal = ({ isOpen, isClose, onPostSuccess }) => {
                       onChange={handleChange}
                       onBlur={handleBlur}
                       error={touched.contact && Boolean(errors.contact)}
-                      helperText={
+                      /*helperText={
                         touched.contact && errors.contact ? errors.contact : " "
                       }
-                      sx={inputSx(touched.contact && errors.contact)}
+                      sx={inputSx(touched.contact && errors.contact)}*/
                     />
                   </Grid>
                 </Grid>

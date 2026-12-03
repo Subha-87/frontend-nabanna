@@ -12,6 +12,7 @@ import "../../TableStyle.css";
 import { SelfEditNet } from "../../component/Button/SelfEditTask";
 import { handleAxiosError, ErrorDisplay } from "@/app/utils/axiosError";
 import { isNew } from "@/app/NewLogic/dayLimit";
+import styles from "./loading.module.css";
 
 const NetWork = ({ setData }) => {
   const { authName } = useAuth();
@@ -24,7 +25,8 @@ const NetWork = ({ setData }) => {
   const getAllTaskforNet = async () => {
     //setIsLoading(true);
     try {
-      const response = await axios.get(`/TaskData/showNetTask/${user}`);
+      //const response = await axios.get(`/TaskData/showNetTask/${user}`);
+      const response = await axios.get("/TaskData/showNetTask");
       //console.log(response);
       const fetchedTask = response.data?.data;
       setTask(fetchedTask); //1st data rendered in ui table
@@ -53,7 +55,9 @@ const NetWork = ({ setData }) => {
   return (
     <>
       {isLoading ? (
-        <div className="text-center text-2xl font-bold">Loading ...</div>
+        <div className={styles.loaderContainer}>
+          <div className={styles.loader}></div>
+        </div>
       ) : error ? (
         <ErrorDisplay err={error} />
       ) : (
