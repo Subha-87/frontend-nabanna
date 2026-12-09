@@ -1,7 +1,7 @@
 import React from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import NabannaImg from "../../../../public/SlideImage/Nabanna_(নবান্ন)_building_facade.jpg";
+import NabannaImg from "../../../../public/SlideImage/Seba_Bhavan.png";
 import WritersImg from "../../../../public/SlideImage/writers-building-kolkata-tourism-entry-fee-timings-holidays-reviews-header.jpg";
 import AliporeImg from "../../../../public/SlideImage/1681456745_dhono.jpg";
 import LoginContainer from "./LoginContainer";
@@ -11,7 +11,7 @@ import "./mainShow.css";
 
 const config = {
   nabanna: {
-    title: "Nabanna IT Sub-Division",
+    title: "SEBA-Bhavan IT PWD",
     image: NabannaImg,
   },
   writers: {
@@ -40,7 +40,7 @@ const LoginPageSubDivision = ({ subdivision }) => {
         initial={{ opacity: 0, y: 50 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6 }}
-        className="relative z-10 w-full max-w-sm bg-white/10 border border-white/20 backdrop-blur-xl rounded-2xl p-8 shadow-xl"
+        className="relative z-10 w-full max-w-sm bg-white/10 border border-white/20 backdrop-blur-xl rounded-2xl p-2 shadow-xl"
       >
         <div className="flex justify-center items-center">
           <Image

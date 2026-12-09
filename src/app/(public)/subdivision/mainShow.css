@@ -22,6 +22,7 @@
   width: 100%;
   max-width: 1400px;
   margin: auto;
+ 
 }
 
 /* Logo */
@@ -55,7 +56,7 @@
   font-size: 24px;
   font-weight: 800;
   color: #ffffff; /* inside text */
-  -webkit-text-stroke: 1.5px #4074b5;
+  -webkit-text-stroke: 1.5px #d15a1e;
 
   text-shadow: 0 3px 8px rgba(0, 0, 0, 0.4);
 

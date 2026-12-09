@@ -10,7 +10,7 @@ import "swiper/css/autoplay";
 
 import "./ImageSlide.css";
 
-import nabanna from "../../../../public/SlideImage/Nabanna_(নবান্ন)_building_facade.jpg";
+import nabanna from "../../../../public/SlideImage/Seba_Bhavan.png";
 import writers from "../../../../public/SlideImage/writers-building-kolkata-tourism-entry-fee-timings-holidays-reviews-header.jpg";
 import alipore from "../../../../public/SlideImage/1681456745_dhono.jpg";
 // import required modules
